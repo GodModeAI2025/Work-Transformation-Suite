@@ -699,4 +699,4 @@ erfasst und nachvollziehbar sind.
 
 ## Lizenz
 
-Apache License 2.0, siehe `LICENSE`.
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Skills und Werkzeuge gilt die [MIT-Lizenz](LICENSE). Externe Quellen und deren Inhalte behalten ihre jeweiligen Nutzungsbedingungen.
